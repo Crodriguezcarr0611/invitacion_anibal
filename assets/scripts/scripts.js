@@ -23,9 +23,9 @@ function enviarConfirmacion() {
       emailjs
         .send("service_7z4jaug", "template_vtyjaje", {
           to_name:
-            "Nombre de invitados: Angélica y Analy- Confirmado para 02 personas",
+            "Nombre de invitados: Anibal y esposa - Confirmado para 02 personas",
           from_name: "Invitado Confirmado",
-          message: "Angélica y Analy - Confirmado para 02 personas",
+          message: "Anibal y esposa - Confirmado para 02 personas",
         })
         .then(
           function (response) {
@@ -65,7 +65,7 @@ function activarMusica() {
 document.addEventListener("DOMContentLoaded", function () {
   Swal.fire({
     icon: "question",
-    title: "¿Están listas?",
+    title: "¿Están listos?",
     iconColor: "green",
     // ANIMACIONES AQUÍ:
     showClass: {
@@ -76,7 +76,7 @@ document.addEventListener("DOMContentLoaded", function () {
     },
     // BOTONES AQUÍ:
     confirmButtonText:
-      '<i class="bi bi-heart-fill me-2" style="color: #e0245e"></i>Sí, estamos listas! <i class="bi bi-heart-fill me-2" style="color: #e0245e;"></i>',
+      '<i class="bi bi-heart-fill me-2" style="color: #e0245e"></i>Sí, estamos listos! <i class="bi bi-heart-fill me-2" style="color: #e0245e;"></i>',
     customClass: {
       confirmButton:
         "btn btn-warning mr-2 animate__animated animate__pulse animate__infinite",
